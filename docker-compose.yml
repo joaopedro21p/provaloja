@@ -1,0 +1,18 @@
+# Uso local (IntelliJ + Tomcat): sobe só o PostgreSQL em localhost:5432
+services:
+  db:
+    image: postgres:16
+    container_name: loja-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: loja
+      POSTGRES_USER: loja
+      POSTGRES_PASSWORD: loja123
+    ports:
+      - "5432:5432"
+    volumes:
+      - loja-dados:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  loja-dados:
