@@ -20,8 +20,9 @@ em uma única transação (`pedido` + `pedido_item`).
 2. Aguarde o ambiente subir: o PostgreSQL inicia junto (as tabelas e os dados são criados pelo `db/init.sql`)
    e o script `scripts/run.sh` compila o projeto, instala o Tomcat 11 e inicia a aplicação.
    Acompanhe com `tail -f /tmp/loja.log` (na primeira vez demora alguns minutos).
-3. Abra a aba **PORTAS**, localize a porta **8080** e abra o endereço no navegador.
-4. Para o professor acessar: na aba **PORTAS**, clique com o botão direito na porta 8080 →
+3. Caso queira compilar manualmente ou der não iniciar automaticamente `bash scripts/run.sh`
+4. Abra a aba **PORTAS**, localize a porta **8080** e abra o endereço no navegador.
+5. Para o professor acessar: na aba **PORTAS**, clique com o botão direito na porta 8080 →
    **Visibilidade da porta → Public**.
 
 Se precisar reiniciar a aplicação manualmente: `bash scripts/run.sh`.
