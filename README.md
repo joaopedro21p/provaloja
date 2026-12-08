@@ -55,7 +55,6 @@ Depois, publique o projeto em um Tomcat 11 (por exemplo, pelo IntelliJ). Para re
 | `/carrinho` | GET / POST | protegido | Ver carrinho; adicionar, aumentar, diminuir, remover e esvaziar |
 | `/checkout` | GET | protegido | Revisão do pedido |
 | `/pedidos` | GET / POST | protegido | GET: meus pedidos; POST: confirma o pedido |
-| `/admin/produtos` | GET / POST | protegido | Cadastro, edição e remoção (lógica) de produtos |
 
 ## Como testar o fechamento do pedido
 
