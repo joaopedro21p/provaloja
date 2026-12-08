@@ -13,7 +13,6 @@
       <a href="${ctx}/carrinho">Carrinho <span class="badge">${qtd}</span></a>
       <c:if test="${not empty sessionScope.usuarioLogado}">
         <a href="${ctx}/pedidos">Meus pedidos</a>
-        <a href="${ctx}/admin/produtos">Gerenciar</a>
       </c:if>
     </nav>
 
