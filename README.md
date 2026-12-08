@@ -65,6 +65,10 @@ Depois, publique o projeto em um Tomcat 11 (por exemplo, pelo IntelliJ). Para re
 5. A tela **Meus pedidos** mostra a confirmação e o carrinho fica vazio.
 6. Para conferir no banco (no terminal do Codespaces):
 
+
+Instalar  pacote cliente do PostgreSQL para consultar: 
+```sudo apt-get update && sudo apt-get install -y postgresql-client```
+
 ```bash
 psql -h localhost -U loja -d loja -c "SELECT * FROM pedido;" -c "SELECT * FROM pedido_item;"
 ```
